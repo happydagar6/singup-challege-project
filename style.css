@@ -1,0 +1,82 @@
+/* Reset and global styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Background matching Figma */
+body {
+    background-color: #222222; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Form Card Styling */
+.form-container {
+    background-color: #ffffff;
+    padding: 40px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.input-group {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 16px;
+    color: #000;
+}
+
+/* Input Fields */
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #000;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #666;
+}
+
+/* Validation Messages */
+.error-msg {
+    color: #e53935; /* Red error text */
+    font-size: 14px;
+    margin-top: 8px;
+    display: none; /* Hidden by default */
+}
+
+.success-msg {
+    color: #43a047; /* Green success text */
+    font-size: 15px;
+    margin-bottom: 20px;
+    display: none; /* Hidden by default */
+}
+
+/* Submit Button */
+button {
+    background-color: #ffffff;
+    color: #000000;
+    border: 1px solid #000000;
+    padding: 10px 30px;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #f0f0f0;
+}
